@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "UXFeedbackSDK",
-            url: "https://github.com/uxfb/uxfbsdk-ios/releases/download/v4.6.0/UXFeedbackSDK.xcframework.zip",
-            checksum: "94d22384f6e0f7d6b73939e61480f37f1b230d881c4397661d6503993c5cdcbe"
+            url: "https://github.com/uxfb/uxfbsdk-ios/releases/download/v4.7.0/UXFeedbackSDK.xcframework.zip",
+            checksum: "3d63379cac06eaf0c8cfc8b79aba18f1cc4b3bf99c624365c97445f5729a4745"
         ),
     ]
 )
